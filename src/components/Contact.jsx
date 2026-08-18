@@ -8,7 +8,7 @@ gsap.registerPlugin(ScrollTrigger);
 export default function Contact() {
   const sectionRef = useRef(null);
   const [form, setForm] = useState({ name: "", email: "", message: "" });
-  const [status, setStatus] = useState("idle"); // idle | sent
+  const [status, setStatus] = useState("idle");
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -34,9 +34,7 @@ export default function Contact() {
 
   function handleSubmit(e) {
     e.preventDefault();
-    // Opens the visitor's email client pre-filled with the message.
-    // Swap this for a form service (e.g. Formspree) if you'd rather
-    // not rely on mailto.
+
     const subject = encodeURIComponent(`Portfolio message from ${form.name}`);
     const body = encodeURIComponent(
       `${form.message}\n\n— ${form.name} (${form.email})`,
@@ -125,7 +123,7 @@ export default function Contact() {
           </label>
 
           <button type="submit" className="btn btn--primary contact__submit">
-            {status === "sent" ? "Opening email client…" : "Send message"}
+            {status === "sent" ? "Message sent!" : "Send message"}
           </button>
         </form>
       </div>

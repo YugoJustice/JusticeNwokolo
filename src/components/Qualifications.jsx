@@ -27,7 +27,6 @@ export default function Qualifications() {
     return () => ctx.revert();
   }, []);
 
-  // Close modal on Escape.
   useEffect(() => {
     if (!activeCert) return;
     function onKey(e) {

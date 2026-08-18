@@ -1,8 +1,6 @@
 import { useEffect, useRef } from "react";
 
-// Lightweight canvas particle network. Runs on requestAnimationFrame,
-// pauses when the tab is hidden, and scales particle count to the
-// screen size so it stays smooth on mobile.
+// particle background
 export default function ParticleBackground() {
   const canvasRef = useRef(null);
 
@@ -16,7 +14,7 @@ export default function ParticleBackground() {
     const mouse = { x: null, y: null, active: false };
 
     const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
+      "(prefers-reduced-motion: reduce)",
     ).matches;
 
     function resize() {
@@ -135,5 +133,7 @@ export default function ParticleBackground() {
     };
   }, []);
 
-  return <canvas ref={canvasRef} className="particle-canvas" aria-hidden="true" />;
+  return (
+    <canvas ref={canvasRef} className="particle-canvas" aria-hidden="true" />
+  );
 }

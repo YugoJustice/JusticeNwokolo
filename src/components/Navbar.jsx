@@ -17,7 +17,6 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Highlight the current section in the navbar as the user scrolls.
   useEffect(() => {
     const sections = navLinks
       .map((l) => document.querySelector(l.href))
@@ -31,14 +30,13 @@ export default function Navbar() {
           }
         });
       },
-      { rootMargin: "-40% 0px -50% 0px", threshold: 0 }
+      { rootMargin: "-40% 0px -50% 0px", threshold: 0 },
     );
 
     sections.forEach((s) => observer.observe(s));
     return () => observer.disconnect();
   }, []);
 
-  // Close the mobile panel on outside click and on Escape.
   useEffect(() => {
     if (!open) return;
     function onClick(e) {
