@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="gp0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1512"/>
+      <stop offset="100%" stop-color="#123522"/>
+    </linearGradient>
+    <pattern id="gridp0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1c2a24" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#gp0)"/>
+  <rect width="800" height="600" fill="url(#gridp0)"/>
+  <rect x="0" y="0" width="800" height="600" fill="none" stroke="#39ff8833" stroke-width="6"/>
+  <text x="50%" y="46%" text-anchor="middle" font-family="monospace" font-size="30" fill="#39ff88">JN</text>
+  <text x="50%" y="56%" text-anchor="middle" font-family="monospace" font-size="16" fill="#8fa89b">replace with your photo</text>
+</svg>
