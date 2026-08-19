@@ -20,6 +20,11 @@ export const profile = {
   socials: [
     { label: "GitHub", url: "https://github.com/YugoJustice/", icon: "github" },
     {
+      label: "LinkedIn",
+      url: "https://www.linkedin.com/in/ugochukwu-nwokolo-0a3524323",
+      icon: "linkedin",
+    },
+    {
       label: "Email",
       url: "mailto:nwokolougochukwu2000@gmail.com",
       icon: "email",

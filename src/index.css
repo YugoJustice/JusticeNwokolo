@@ -1011,20 +1011,24 @@ code {
 }
 
 .contact__social {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  padding: 9px 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
   border: 1px solid var(--border);
-  border-radius: 20px;
+  border-radius: 50%;
   color: var(--text-muted);
   transition:
     border-color 0.25s var(--ease),
-    color 0.25s var(--ease);
+    color 0.25s var(--ease),
+    transform 0.25s var(--ease);
 }
 
 .contact__social:hover {
   border-color: var(--accent);
   color: var(--accent);
+  transform: translateY(-2px);
 }
 
 .contact__form {
