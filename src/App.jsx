@@ -4,6 +4,7 @@ import About from "./components/About";
 import TechStack from "./components/TechStack";
 import Projects from "./components/Projects";
 import Qualifications from "./components/Qualifications";
+import Resume from "./components/Resume";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
@@ -17,6 +18,7 @@ export default function App() {
         <TechStack />
         <Projects />
         <Qualifications />
+        <Resume />
         <Contact />
       </main>
       <Footer />

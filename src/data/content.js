@@ -143,6 +143,11 @@ export const qualifications = [
   },
 ];
 
+export const resume = {
+  image: "/images/resume/resume.png",
+  pdf: "/resume/Ugochukwu_Justice_Resume.pdf",
+};
+
 export const navLinks = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
