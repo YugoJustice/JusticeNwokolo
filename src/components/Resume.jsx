@@ -46,7 +46,7 @@ export default function Resume() {
         <p className="section__eyebrow">// resume</p>
         <h2 className="section__title">Resume</h2>
         <p className="section__lede">
-          View my resume as an image, or download the PDF version.
+          A look at my professional background and experience.
         </p>
 
         <div className="resume__card">
