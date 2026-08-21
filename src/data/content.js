@@ -1,13 +1,13 @@
 export const profile = {
   name: "Justice Nwokolo",
-  role: "Frontend Developer & Designer",
+  role: "Frontend Web Developer & Designer",
 
   tagline: "I build fast, accessible interfaces and design them first.",
 
   terminalLines: [
     "const developer = {",
     "  name: 'Justice Nwokolo',",
-    "  role: 'Frontend Developer & Designer',",
+    "  role: 'Frontend Web Developer & Designer',",
     "  focus: ['React', 'UI/UX', 'Motion'],",
     "  status: 'Open to work',",
     "};",
@@ -35,7 +35,7 @@ export const profile = {
 export const about = {
   heading: "About me",
   paragraphs: [
-    "I'm Justice Nwokolo — a frontend developer and designer who enjoys turning ideas into interfaces that feel good to use. I care about the small details: the easing on a hover state, the rhythm of a layout, the moment a page first loads.",
+    "I'm Justice Nwokolo — a frontend web developer and designer who enjoys turning ideas into interfaces that feel good to use. I care about the small details: the easing on a hover state, the rhythm of a layout, the moment a page first loads.",
     "My work sits between design and engineering. I sketch the interface, then build it — usually in React — paying close attention to performance, accessibility and how it holds up on a small screen just as well as a large one.",
     "When I'm not shipping UI, I'm sharpening the craft: exploring new motion techniques, refining a design system, or picking apart a product I admire to see how it's put together.",
   ],
