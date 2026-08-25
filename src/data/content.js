@@ -2,7 +2,7 @@ export const profile = {
   name: "Justice Nwokolo",
   role: "Frontend Web Developer & Designer",
 
-  tagline: "I build fast, accessible interfaces and design them first.",
+  tagline: "I build fast, accessible web interfaces.",
 
   terminalLines: [
     "const developer = {",
