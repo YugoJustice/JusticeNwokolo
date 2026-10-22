@@ -77,6 +77,15 @@ export const projects = [
   },
   {
     id: 2,
+    title: "Kento Headphones",
+    description:
+      "A polished, animated product launch website for a premium headphone brand, with multiple pages, smooth scroll-driven motion, and a clean showcase of features and design details.",
+    image: "/images/projects/kento.webp",
+    tags: ["React", "GSAP", "UI/UX"],
+    link: "https://kentoheadphones.vercel.app/",
+  },
+  {
+    id: 3,
     title: "Numi Finance Tracker",
     description:
       "A modern personal finance application that helps users track expenses, manage budgets, and visualize spending habits through interactive charts and insightful financial analytics.",
@@ -85,7 +94,7 @@ export const projects = [
     link: "https://numifinance.vercel.app",
   },
   {
-    id: 3,
+    id: 4,
     title: "Velora Fashion Store",
     description:
       "A modern e-commerce platform for a fashion brand, offering a seamless shopping experience with intuitive navigation and responsive design.",
@@ -94,7 +103,7 @@ export const projects = [
     link: "https://velorafashionstores.netlify.app",
   },
   {
-    id: 4,
+    id: 5,
     title: "Aurelius Business Bank",
     description:
       "A modern digital banking platform built with React, focused on professional fintech design, seamless navigation, and a trustworthy user experience across all devices.",
@@ -103,7 +112,7 @@ export const projects = [
     link: "https://aureliusbank.vercel.app",
   },
   {
-    id: 5,
+    id: 6,
     title: "Sky Cast Weather",
     description:
       "A real-time weather dashboard built with React that delivers live forecasts, interactive charts, dynamic weather-based theming, and location-aware weather insights for cities worldwide.",
